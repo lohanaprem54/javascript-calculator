@@ -1,0 +1,108 @@
+input[type="button"]  {
+    width: 100%;
+    height: 100%;
+    text-align: center  ;
+}
+input::placeholder {
+    text-align: center;
+}
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#667eea,#764ba2,#00c9ff,#92fe9d);
+    background-size:400% 400%;
+    animation:bg 12s ease infinite;
+}
+
+@keyframes bg{
+    0%{
+        background-position:0% 50%;
+    }
+    50%{
+        background-position:100% 50%;
+    }
+    100%{
+        background-position:0% 50%;
+    }
+}
+
+table{
+    padding:25px;
+    border-radius:25px;
+    backdrop-filter:blur(15px);
+    background:rgba(255,255,255,.08);
+    border:1px solid rgba(255,255,255,.2);
+    box-shadow:
+    0 20px 45px rgba(0,0,0,.3),
+    inset 0 0 10px rgba(255,255,255,.15);
+}
+
+input[type="text"]{
+    width:100%;
+    height:70px;
+    border:none;
+    outline:none;
+    border-radius:15px;
+    background:rgba(255,255,255,.15);
+    color:#fff;
+    font-size:30px;
+    text-align:right;
+    padding:15px;
+    margin-bottom:12px;
+    backdrop-filter:blur(10px);
+}
+
+input[type="text"]::placeholder{
+    color:#ddd;
+}
+
+input[type="button"]{
+    width:75px;
+    height:75px;
+    margin:5px;
+    border:none;
+    border-radius:18px;
+    font-size:24px;
+    font-weight:bold;
+    cursor:pointer;
+    color:white;
+    background:rgba(255,255,255,.12);
+    backdrop-filter:blur(10px);
+    box-shadow:
+    0 10px 20px rgba(0,0,0,.25),
+    inset 0 1px 2px rgba(255,255,255,.3);
+    transition:.25s;
+}
+
+input[type="button"]:hover{
+    transform:translateY(-4px) scale(1.05);
+    background:rgba(255,255,255,.25);
+}
+
+input[type="button"]:active{
+    transform:scale(.93);
+}
+
+input[value="C"]{
+    background:#ff4b5c;
+}
+
+input[value="="]{
+    background:#00c853;
+}
+
+input[value="+"],
+input[value="-"],
+input[value="*"],
+input[value="/"]{
+    background:#ff9800;
+}
